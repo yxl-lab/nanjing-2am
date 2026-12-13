@@ -1,0 +1,2792 @@
+[
+  {
+    "shot": "01 夜入府院",
+    "start": 1,
+    "frames": 93,
+    "filename": "01.blend",
+    "sha256": "e4b7b6a68068df47b13f18d8ec30b6e2b8d7c3ec37d5e680852ef1c24dbd6b0c",
+    "engine": "CYCLES",
+    "meshes": 112,
+    "lights": 19,
+    "materials": 54,
+    "unique_faces": 274636,
+    "unique_vertices": 457815,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -2.3085735,
+          -44.7983017,
+          1.4755324
+        ],
+        "forward": [
+          0.054393,
+          0.9924888,
+          0.1095781
+        ],
+        "lens": 33.4,
+        "focus": 41.0
+      },
+      {
+        "frame": 47,
+        "position": [
+          -0.9959141,
+          -42.0467186,
+          1.6126095
+        ],
+        "forward": [
+          0.0252158,
+          0.9927954,
+          0.1171388
+        ],
+        "lens": 33.4,
+        "focus": 38.897434
+      },
+      {
+        "frame": 93,
+        "position": [
+          0.3289549,
+          -39.2953949,
+          1.7632344
+        ],
+        "forward": [
+          -0.0093763,
+          0.9920468,
+          0.1255201
+        ],
+        "lens": 33.4,
+        "focus": 37.0
+      }
+    ],
+    "camera": "01 ｜ 夜入府院",
+    "camera_move": 6.109142,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜总统府门楼 · 三券门",
+      "二｜镂花铁门与旗帜",
+      "三｜林森路",
+      "四｜梧桐与花木",
+      "五｜前院与大堂",
+      "八｜门楼 · 檐下的光"
+    ]
+  },
+  {
+    "shot": "02 文书局",
+    "start": 94,
+    "frames": 97,
+    "filename": "02.blend",
+    "sha256": "e4016f88caf800efbba08e22725cd4334db37f1151882f4b932baf79f637804a",
+    "engine": "CYCLES",
+    "meshes": 49,
+    "lights": 16,
+    "materials": 58,
+    "unique_faces": 240056,
+    "unique_vertices": 329329,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.681,
+          -3.237,
+          1.057
+        ],
+        "forward": [
+          -0.3339745,
+          0.9425818,
+          -0.0007121
+        ],
+        "lens": 29.0,
+        "focus": 1.171915
+      },
+      {
+        "frame": 49,
+        "position": [
+          0.5995,
+          -3.1174998,
+          1.0301601
+        ],
+        "forward": [
+          -0.3232034,
+          0.9462938,
+          -0.0082251
+        ],
+        "lens": 29.0,
+        "focus": 2.490928
+      },
+      {
+        "frame": 97,
+        "position": [
+          0.518,
+          -2.9979999,
+          0.992
+        ],
+        "forward": [
+          -0.3113647,
+          0.9501945,
+          -0.0135036
+        ],
+        "lens": 29.0,
+        "focus": 4.026138
+      }
+    ],
+    "camera": "摄影机 02",
+    "camera_move": 0.29671,
+    "distance_scale": 1.0,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "form0.png": "FILE",
+      "form1.png": "FILE",
+      "herringbone_parquet.jpg": "FILE",
+      "paper.png": "FILE",
+      "porcelain.png": "FILE",
+      "title.png": "FILE"
+    },
+    "groups": [
+      "建筑 | 鱼骨地板 · 墙裙",
+      "第一局 | 收发档案柜",
+      "第一局 | 两侧办公桌",
+      "第一局 | 近景 · 案头收文",
+      "第一局 | 椅与散页",
+      "摄影 | 窗扇光与灯下",
+      "摄影 | 摄影机与焦点"
+    ]
+  },
+  {
+    "shot": "03 纸堆",
+    "start": 191,
+    "frames": 72,
+    "filename": "03.blend",
+    "sha256": "87ff1cb6ee46ef3cdcef8eec5a803eafac09f500bcef34a1c8463a23953b89ba",
+    "engine": "CYCLES",
+    "meshes": 361,
+    "lights": 9,
+    "materials": 21,
+    "unique_faces": 107620,
+    "unique_vertices": 112494,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          1.952,
+          -5.2909999,
+          1.73
+        ],
+        "forward": [
+          -0.4034427,
+          0.8855182,
+          -0.2304161
+        ],
+        "lens": 53.0,
+        "focus": 5.479379
+      },
+      {
+        "frame": 37,
+        "position": [
+          1.459275,
+          -4.993227,
+          1.6979322
+        ],
+        "forward": [
+          -0.3208141,
+          0.9154747,
+          -0.2428672
+        ],
+        "lens": 53.0,
+        "focus": 5.332171
+      },
+      {
+        "frame": 72,
+        "position": [
+          0.984,
+          -4.7059999,
+          1.6670001
+        ],
+        "forward": [
+          -0.225059,
+          0.9405035,
+          -0.2545618
+        ],
+        "lens": 53.0,
+        "focus": 5.034243
+      }
+    ],
+    "camera": "地面的折页 · 纸堆",
+    "camera_move": 1.132792,
+    "distance_scale": 0.10000000149011612,
+    "images": {
+      "award.png": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "issue.png": "FILE",
+      "porcelain.png": "FILE",
+      "pulp.png": "FILE",
+      "register.png": "FILE"
+    },
+    "groups": [
+      "01｜旧木地面",
+      "02｜文书局 · 桌脚与后墙",
+      "03｜散落与折叠",
+      "10｜月光与扫过的灯",
+      "17｜悬浮纸尘 · 两股对流",
+      "18｜摄影机 · 镜头与焦面"
+    ]
+  },
+  {
+    "shot": "04 凌晨两点",
+    "start": 263,
+    "frames": 98,
+    "filename": "04.blend",
+    "sha256": "4c9993f4965955f8f1b495353b0d109f498f3d5e623077b7bb396bcfb3426a29",
+    "engine": "CYCLES",
+    "meshes": 92,
+    "lights": 16,
+    "materials": 47,
+    "unique_faces": 214484,
+    "unique_vertices": 407142,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -0.8353108,
+          -3.6289902,
+          1.1121831
+        ],
+        "forward": [
+          0.0397977,
+          0.9983726,
+          0.0408462
+        ],
+        "lens": 25.66,
+        "focus": 3.916
+      },
+      {
+        "frame": 50,
+        "position": [
+          -0.2455421,
+          -1.8131722,
+          1.0151293
+        ],
+        "forward": [
+          -0.007136,
+          0.9986951,
+          0.0505677
+        ],
+        "lens": 25.66,
+        "focus": 5.781853
+      },
+      {
+        "frame": 98,
+        "position": [
+          0.3329952,
+          -0.0482911,
+          0.9302764
+        ],
+        "forward": [
+          -0.0657476,
+          0.9959809,
+          0.060823
+        ],
+        "lens": 25.66,
+        "focus": 10.138
+      }
+    ],
+    "camera": "04 ｜ 凌晨两点",
+    "camera_move": 3.770882,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "pulp.png": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜堂后 · 石栏东廊",
+      "二｜内院海棠",
+      "三｜窗格与月光",
+      "四｜湿纸、散页与夹板"
+    ]
+  },
+  {
+    "shot": "05 四月二十三",
+    "start": 361,
+    "frames": 112,
+    "filename": "05.blend",
+    "sha256": "25f13e95348724b3c84ff01d2ebbe9501330bf9343c8617979fbcdb43b7891b1",
+    "engine": "CYCLES",
+    "meshes": 1574,
+    "lights": 1,
+    "materials": 87,
+    "unique_faces": 934803,
+    "unique_vertices": 1925599,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          65.0,
+          -178.3999939,
+          173.0
+        ],
+        "forward": [
+          -0.214705,
+          0.7964214,
+          -0.5653449
+        ],
+        "lens": 28.2,
+        "focus": 10.0
+      },
+      {
+        "frame": 57,
+        "position": [
+          41.2290192,
+          -162.164917,
+          159.4960632
+        ],
+        "forward": [
+          -0.1467061,
+          0.8252128,
+          -0.5454368
+        ],
+        "lens": 28.402,
+        "focus": 10.0
+      },
+      {
+        "frame": 112,
+        "position": [
+          18.0,
+          -146.3000031,
+          146.3000031
+        ],
+        "forward": [
+          -0.073233,
+          0.8506012,
+          -0.5206866
+        ],
+        "lens": 28.6,
+        "focus": 10.0
+      }
+    ],
+    "camera": "轨道｜05 四月二十三",
+    "camera_move": 62.867315,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "dark_brick_wall.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE",
+      "yellow_brick.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 05 四月二十三",
+      "远景｜金陵街巷",
+      "西路｜参谋本部、礼堂及图书馆",
+      "西区 ｜ 煦园与临时大总统办公室",
+      "街景 | 四十年代轿车",
+      "林森路｜街面、庭院与甬道",
+      "林森路 · 总统府门楼 │ 1948",
+      "庭荫｜乔木与落叶",
+      "中路｜秘书及政务办公",
+      "中路｜大堂、二堂与礼仪空间",
+      "东路｜行政院与附属院落",
+      "全景 ｜ 城市与府院"
+    ]
+  },
+  {
+    "shot": "06 清晨的机场",
+    "start": 473,
+    "frames": 76,
+    "filename": "06.blend",
+    "sha256": "ce6bda5e1b59498dc3976e882bccd4a9436745d6e5febf13515ff00a2946462c",
+    "engine": "CYCLES",
+    "meshes": 12,
+    "lights": 2,
+    "materials": 37,
+    "unique_faces": 107794,
+    "unique_vertices": 151049,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          17.1000004,
+          -27.4500008,
+          2.3010001
+        ],
+        "forward": [
+          -0.5624109,
+          0.8267348,
+          0.0142656
+        ],
+        "lens": 32.0,
+        "focus": 10.0
+      },
+      {
+        "frame": 39,
+        "position": [
+          14.3081551,
+          -25.8481216,
+          2.0594471
+        ],
+        "forward": [
+          -0.5211265,
+          0.8531948,
+          0.022042
+        ],
+        "lens": 30.983,
+        "focus": 10.0
+      },
+      {
+        "frame": 76,
+        "position": [
+          11.6099997,
+          -24.2999992,
+          1.826
+        ],
+        "forward": [
+          -0.4709556,
+          0.8816082,
+          0.0311137
+        ],
+        "lens": 30.0,
+        "focus": 10.0
+      }
+    ],
+    "camera": "轨道｜06 清晨的机场",
+    "camera_move": 6.347302,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "dark_brick_wall.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE",
+      "yellow_brick.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 06 清晨的机场",
+      "机坪 ｜ 民航",
+      "街景 | 四十年代轿车"
+    ]
+  },
+  {
+    "shot": "07 飞离南京",
+    "start": 549,
+    "frames": 76,
+    "filename": "07.blend",
+    "sha256": "15f7383896b492bdc752c4ea39ceb9bbdc3f97af930b1ca6d4419f013fb25226",
+    "engine": "CYCLES",
+    "meshes": 7,
+    "lights": 1,
+    "materials": 11,
+    "unique_faces": 23836,
+    "unique_vertices": 32420,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          2.0999999,
+          0.0,
+          1.0
+        ],
+        "forward": [
+          -0.2328762,
+          0.9134921,
+          0.3336175
+        ],
+        "lens": 39.0,
+        "focus": 10.0
+      },
+      {
+        "frame": 39,
+        "position": [
+          4.4901037,
+          1.0170655,
+          1.7424579
+        ],
+        "forward": [
+          0.0912533,
+          0.9484475,
+          0.3035129
+        ],
+        "lens": 46.119,
+        "focus": 10.0
+      },
+      {
+        "frame": 76,
+        "position": [
+          6.8000002,
+          2.0,
+          2.46
+        ],
+        "forward": [
+          0.2325772,
+          0.9314954,
+          0.279686
+        ],
+        "lens": 53.0,
+        "focus": 10.0
+      }
+    ],
+    "camera": "轨道｜07 飞离南京",
+    "camera_move": 5.312401,
+    "distance_scale": 1.0,
+    "images": {},
+    "groups": [
+      "摄影组 ｜ 07 飞离南京",
+      "离场 · 天光"
+    ]
+  },
+  {
+    "shot": "08 撤岗",
+    "start": 625,
+    "frames": 96,
+    "filename": "08.blend",
+    "sha256": "b6b3216b4c5fbfba540d806ba04ad0794726d960a4b2e1b4dfa9bff5ef6319fb",
+    "engine": "CYCLES",
+    "meshes": 139,
+    "lights": 3,
+    "materials": 56,
+    "unique_faces": 277177,
+    "unique_vertices": 464811,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          13.1108131,
+          -39.3990326,
+          1.522014
+        ],
+        "forward": [
+          -0.319935,
+          0.9223256,
+          0.216696
+        ],
+        "lens": 26.32,
+        "focus": 42.0
+      },
+      {
+        "frame": 49,
+        "position": [
+          10.707366,
+          -37.3209229,
+          1.4874264
+        ],
+        "forward": [
+          -0.2856678,
+          0.9393842,
+          0.1896083
+        ],
+        "lens": 29.241,
+        "focus": 37.516594
+      },
+      {
+        "frame": 96,
+        "position": [
+          8.3673258,
+          -35.2965126,
+          1.4616849
+        ],
+        "forward": [
+          -0.2450143,
+          0.9566871,
+          0.157219
+        ],
+        "lens": 32.09,
+        "focus": 34.0
+      }
+    ],
+    "camera": "08 ｜ 撤岗",
+    "camera_move": 6.271766,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜总统府门楼 · 三券门",
+      "二｜镂花铁门与旗帜",
+      "三｜林森路",
+      "四｜梧桐与花木",
+      "五｜前院与大堂",
+      "八｜门楼 · 檐下的光"
+    ]
+  },
+  {
+    "shot": "09 园中",
+    "start": 721,
+    "frames": 72,
+    "filename": "09.blend",
+    "sha256": "63fd793799b8bd594cd9770315a1301dca6a32aac613358a2e7853df8476e9d8",
+    "engine": "CYCLES",
+    "meshes": 130,
+    "lights": 3,
+    "materials": 55,
+    "unique_faces": 541252,
+    "unique_vertices": 1329167,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -62.1399994,
+          87.3000031,
+          2.3399999
+        ],
+        "forward": [
+          -0.431427,
+          0.9017987,
+          0.0250982
+        ],
+        "lens": 29.0,
+        "focus": 10.0
+      },
+      {
+        "frame": 37,
+        "position": [
+          -60.6638641,
+          90.7714691,
+          1.9836906
+        ],
+        "forward": [
+          -0.5533539,
+          0.8319285,
+          0.0411628
+        ],
+        "lens": 29.0,
+        "focus": 10.0
+      },
+      {
+        "frame": 72,
+        "position": [
+          -59.2400017,
+          94.1200027,
+          1.64
+        ],
+        "forward": [
+          -0.6698521,
+          0.7402878,
+          0.0571998
+        ],
+        "lens": 29.0,
+        "focus": 10.0
+      }
+    ],
+    "camera": "轨道｜09 园中",
+    "camera_move": 7.443949,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 09 园中",
+      "西路｜参谋本部、礼堂及图书馆",
+      "西区 ｜ 煦园与临时大总统办公室",
+      "林森路｜街面、庭院与甬道",
+      "庭荫｜乔木与落叶",
+      "中路｜大堂、二堂与礼仪空间",
+      "煦园 ｜ 水与枝梢"
+    ]
+  },
+  {
+    "shot": "10 旧日大堂",
+    "start": 793,
+    "frames": 70,
+    "filename": "10.blend",
+    "sha256": "efc83436480a23b1ef21459322230d549d19c8a15d4a770eb47dd2ec03bddaa0",
+    "engine": "CYCLES",
+    "meshes": 99,
+    "lights": 5,
+    "materials": 43,
+    "unique_faces": 214298,
+    "unique_vertices": 415522,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -4.5691867,
+          39.2309685,
+          1.2880141
+        ],
+        "forward": [
+          0.0960934,
+          0.9897557,
+          0.1055918
+        ],
+        "lens": 33.63,
+        "focus": 34.0
+      },
+      {
+        "frame": 36,
+        "position": [
+          -2.3428683,
+          41.7765312,
+          1.3622243
+        ],
+        "forward": [
+          0.0554129,
+          0.9924098,
+          0.1097829
+        ],
+        "lens": 33.63,
+        "focus": 31.831753
+      },
+      {
+        "frame": 70,
+        "position": [
+          -0.1998521,
+          44.2422714,
+          1.4413803
+        ],
+        "forward": [
+          0.008966,
+          0.9934354,
+          0.1140423
+        ],
+        "lens": 33.63,
+        "focus": 30.0
+      }
+    ],
+    "camera": "10 ｜ 旧日大堂",
+    "camera_move": 6.650408,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜大堂 · 七开间与穿堂",
+      "二｜庭院 · 树影与潮石",
+      "三｜四月的清晨"
+    ]
+  },
+  {
+    "shot": "11 子超楼",
+    "start": 863,
+    "frames": 90,
+    "filename": "11.blend",
+    "sha256": "9d7128b014ad822dfdefc943f1dc21a62667398ce8f98fc2ad06a70df6b51aef",
+    "engine": "CYCLES",
+    "meshes": 112,
+    "lights": 3,
+    "materials": 57,
+    "unique_faces": 273850,
+    "unique_vertices": 898240,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -8.8299999,
+          185.2700043,
+          2.3800001
+        ],
+        "forward": [
+          0.2415545,
+          0.9492543,
+          0.2014152
+        ],
+        "lens": 24.92,
+        "focus": 10.0
+      },
+      {
+        "frame": 46,
+        "position": [
+          -5.2086587,
+          188.0240479,
+          2.8922627
+        ],
+        "forward": [
+          0.1583837,
+          0.9627618,
+          0.2191003
+        ],
+        "lens": 24.276,
+        "focus": 10.0
+      },
+      {
+        "frame": 90,
+        "position": [
+          -1.6900001,
+          190.6999969,
+          3.3900001
+        ],
+        "forward": [
+          0.0613337,
+          0.9694687,
+          0.2374208
+        ],
+        "lens": 23.65,
+        "focus": 10.0
+      }
+    ],
+    "camera": "轨道｜11 子超楼",
+    "camera_move": 9.026878,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE",
+      "yellow_brick.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 11 子超楼",
+      "西路｜参谋本部、礼堂及图书馆",
+      "林森路｜街面、庭院与甬道",
+      "庭荫｜乔木与落叶",
+      "中路｜秘书及政务办公",
+      "中路｜大堂、二堂与礼仪空间",
+      "东路｜行政院与附属院落",
+      "子超楼 ｜ 接近台阶"
+    ]
+  },
+  {
+    "shot": "12 第一局",
+    "start": 953,
+    "frames": 79,
+    "filename": "12.blend",
+    "sha256": "9b1ceb41c4714c8185a9ef67973641719eac953fc0c5c8dca64cc07d62bbac4e",
+    "engine": "CYCLES",
+    "meshes": 46,
+    "lights": 7,
+    "materials": 54,
+    "unique_faces": 217751,
+    "unique_vertices": 294677,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          1.823,
+          -3.881,
+          1.811
+        ],
+        "forward": [
+          -0.4741312,
+          0.8758308,
+          -0.0901112
+        ],
+        "lens": 33.0,
+        "focus": 5.427523
+      },
+      {
+        "frame": 40,
+        "position": [
+          1.5775,
+          -3.7969999,
+          1.74616
+        ],
+        "forward": [
+          -0.4350854,
+          0.8952702,
+          -0.0958748
+        ],
+        "lens": 33.0,
+        "focus": 4.672773
+      },
+      {
+        "frame": 79,
+        "position": [
+          1.332,
+          -3.7130001,
+          1.67
+        ],
+        "forward": [
+          -0.3898153,
+          0.915472,
+          -0.0997754
+        ],
+        "lens": 33.0,
+        "focus": 3.902512
+      }
+    ],
+    "camera": "摄影机 12",
+    "camera_move": 0.537871,
+    "distance_scale": 1.0,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "form0.png": "FILE",
+      "form1.png": "FILE",
+      "herringbone_parquet.jpg": "FILE",
+      "paper.png": "FILE",
+      "porcelain.png": "FILE",
+      "title.png": "FILE"
+    },
+    "groups": [
+      "建筑 | 鱼骨地板 · 墙裙",
+      "第一局 | 收发档案柜",
+      "第一局 | 两侧办公桌",
+      "第一局 | 近景 · 案头收文",
+      "摄影 | 窗扇光与灯下",
+      "摄影 | 摄影机与焦点"
+    ]
+  },
+  {
+    "shot": "13 收讫",
+    "start": 1032,
+    "frames": 60,
+    "filename": "13.blend",
+    "sha256": "aef204a443c49705c87836e46c3ecd2cad422e18bfca32fb90e129356fba456e",
+    "engine": "CYCLES",
+    "meshes": 120,
+    "lights": 5,
+    "materials": 17,
+    "unique_faces": 11270,
+    "unique_vertices": 13107,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -1.4561191,
+          -2.7038414,
+          1.763
+        ],
+        "forward": [
+          0.4310425,
+          0.760757,
+          -0.485233
+        ],
+        "lens": 99.0,
+        "focus": 3.579424
+      },
+      {
+        "frame": 31,
+        "position": [
+          -1.0015632,
+          -2.5405326,
+          1.9628305
+        ],
+        "forward": [
+          0.3126138,
+          0.7651549,
+          -0.5628593
+        ],
+        "lens": 99.0,
+        "focus": 3.284495
+      },
+      {
+        "frame": 60,
+        "position": [
+          -0.6198285,
+          -2.3206501,
+          2.1559999
+        ],
+        "forward": [
+          0.191082,
+          0.7224758,
+          -0.664467
+        ],
+        "lens": 99.0,
+        "focus": 3.227642
+      }
+    ],
+    "camera": "收讫 · 移焦",
+    "camera_move": 1.003731,
+    "distance_scale": 0.10000000149011612,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "ledger.png": "FILE"
+    },
+    "groups": [
+      "01 | 经手的公文",
+      "02 | 朱泥 · 只见柄下端",
+      "03 | 包金自来水笔",
+      "04 | 待归档的册页与墨具",
+      "05 | 天光 · 暖灯 · 负补光",
+      "06 | 百毫米微距 · 焦点跟随"
+    ]
+  },
+  {
+    "shot": "14 等候批示",
+    "start": 1092,
+    "frames": 62,
+    "filename": "14.blend",
+    "sha256": "8b66284e12a14a67cfe2a0e344ad6f12053c7cebefd19951f243cdb93fa42368",
+    "engine": "CYCLES",
+    "meshes": 21,
+    "lights": 6,
+    "materials": 46,
+    "unique_faces": 144780,
+    "unique_vertices": 198589,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -1.311,
+          -2.8169999,
+          1.3609999
+        ],
+        "forward": [
+          0.406751,
+          0.9098292,
+          -0.0822461
+        ],
+        "lens": 41.0,
+        "focus": 3.029893
+      },
+      {
+        "frame": 32,
+        "position": [
+          -1.1397504,
+          -2.6962078,
+          1.3401544
+        ],
+        "forward": [
+          0.381687,
+          0.9195405,
+          -0.0935967
+        ],
+        "lens": 41.0,
+        "focus": 2.858971
+      },
+      {
+        "frame": 62,
+        "position": [
+          -0.975,
+          -2.5799999,
+          1.309
+        ],
+        "forward": [
+          0.3545777,
+          0.929472,
+          -0.1017671
+        ],
+        "lens": 41.0,
+        "focus": 2.698442
+      }
+    ],
+    "camera": "摄影机 14",
+    "camera_move": 0.414602,
+    "distance_scale": 1.0,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "herringbone_parquet.jpg": "FILE",
+      "paper.png": "FILE",
+      "porcelain.png": "FILE",
+      "title.png": "FILE"
+    },
+    "groups": [
+      "建筑 | 鱼骨地板 · 墙裙",
+      "二楼 | 总统办公室",
+      "摄影 | 二楼灯光",
+      "摄影 | 摄影机与焦点"
+    ]
+  },
+  {
+    "shot": "15 编印公报",
+    "start": 1154,
+    "frames": 71,
+    "filename": "15.blend",
+    "sha256": "7645cf5db48b3b1ff0aecd40ecf5f9aa1927d0d99a71a1eb59c09502cc9be717",
+    "engine": "CYCLES",
+    "meshes": 22,
+    "lights": 3,
+    "materials": 5,
+    "unique_faces": 11350,
+    "unique_vertices": 11607,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.0340284,
+          -2.460753,
+          3.4068151
+        ],
+        "forward": [
+          0.0297264,
+          0.490221,
+          -0.8710911
+        ],
+        "lens": 94.0,
+        "focus": 3.821
+      },
+      {
+        "frame": 36,
+        "position": [
+          0.1439892,
+          -2.3856533,
+          3.2686272
+        ],
+        "forward": [
+          0.0079186,
+          0.4869246,
+          -0.8734081
+        ],
+        "lens": 94.0,
+        "focus": 3.601721
+      },
+      {
+        "frame": 71,
+        "position": [
+          0.25395,
+          -2.3105536,
+          3.1303849
+        ],
+        "forward": [
+          -0.0160233,
+          0.4830308,
+          -0.8754568
+        ],
+        "lens": 94.0,
+        "focus": 3.438922
+      }
+    ],
+    "camera": "第十五镜｜活字 · 自上向下移焦",
+    "camera_move": 0.383848,
+    "distance_scale": 0.10000000149011612,
+    "images": {
+      "award.png": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "issue.png": "FILE",
+      "porcelain.png": "FILE",
+      "pulp.png": "FILE",
+      "register.png": "FILE"
+    },
+    "groups": [
+      "09｜公报与毛边纸 · 文书局",
+      "11｜窗光 · 纸面",
+      "18｜摄影机 · 镜头与焦面"
+    ]
+  },
+  {
+    "shot": "16 院子里的纸",
+    "start": 1225,
+    "frames": 78,
+    "filename": "16.blend",
+    "sha256": "0f5047012f0e79de0046e6b1b778f6688a69d752bc45ff72068afde9595b6a1b",
+    "engine": "CYCLES",
+    "meshes": 265,
+    "lights": 6,
+    "materials": 59,
+    "unique_faces": 533748,
+    "unique_vertices": 1255942,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -0.264,
+          61.0499992,
+          0.432
+        ],
+        "forward": [
+          0.2609303,
+          0.9442303,
+          -0.2008601
+        ],
+        "lens": 38.0,
+        "focus": 1.18
+      },
+      {
+        "frame": 40,
+        "position": [
+          0.0191294,
+          61.2141876,
+          0.3638863
+        ],
+        "forward": [
+          0.0110089,
+          0.9870871,
+          -0.1598062
+        ],
+        "lens": 36.983,
+        "focus": 1.016832
+      },
+      {
+        "frame": 78,
+        "position": [
+          0.293,
+          61.3730011,
+          0.298
+        ],
+        "forward": [
+          -0.2918186,
+          0.9516337,
+          -0.0961006
+        ],
+        "lens": 36.0,
+        "focus": 0.859
+      }
+    ],
+    "camera": "轨道｜16 院子里的纸",
+    "camera_move": 0.657674,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "file.png": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "pulp.png": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 16 院子里的纸",
+      "林森路｜街面、庭院与甬道",
+      "庭荫｜乔木与落叶",
+      "中路｜秘书及政务办公",
+      "中路｜大堂、二堂与礼仪空间",
+      "落单的卷宗 ｜ 中庭"
+    ]
+  },
+  {
+    "shot": "17 长江",
+    "start": 1303,
+    "frames": 104,
+    "filename": "17.blend",
+    "sha256": "8dbd4984be529e963e36eca610eb0d22b8a4abc2f937cdf7f1c15f53a08df57a",
+    "engine": "CYCLES",
+    "meshes": 9,
+    "lights": 7,
+    "materials": 24,
+    "unique_faces": 94181,
+    "unique_vertices": 127434,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -1.5,
+          -1.6,
+          1.131
+        ],
+        "forward": [
+          0.0207335,
+          0.9954911,
+          0.0925622
+        ],
+        "lens": 36.4,
+        "focus": 10.0
+      },
+      {
+        "frame": 53,
+        "position": [
+          0.3881758,
+          0.5716554,
+          1.0793339
+        ],
+        "forward": [
+          0.0266162,
+          0.9957306,
+          0.088386
+        ],
+        "lens": 35.59,
+        "focus": 10.0
+      },
+      {
+        "frame": 104,
+        "position": [
+          2.23,
+          2.6900001,
+          1.055962
+        ],
+        "forward": [
+          0.0337234,
+          0.993598,
+          0.107825
+        ],
+        "lens": 34.8,
+        "focus": 10.0
+      }
+    ],
+    "camera": "轨道｜17 长江",
+    "camera_move": 5.685366,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "dark_brick_wall.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "japanese_camphor_bark.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "white_plaster_rough_02.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE",
+      "yellow_brick.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 17 长江",
+      "潮 ｜ 江面",
+      "江边 ｜ 街市、栈桥与工厂",
+      "木帆船 01",
+      "木帆船 02",
+      "木帆船 03",
+      "木帆船 04",
+      "木帆船 05",
+      "木帆船 06",
+      "木帆船 07"
+    ]
+  },
+  {
+    "shot": "18 下关",
+    "start": 1407,
+    "frames": 79,
+    "filename": "18.blend",
+    "sha256": "419b9a94797f8c41f1020304f84f062eb55923b935911791bc596cd97401b1e4",
+    "engine": "CYCLES",
+    "meshes": 7,
+    "lights": 8,
+    "materials": 27,
+    "unique_faces": 137659,
+    "unique_vertices": 189816,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          1.373,
+          -0.647,
+          1.322
+        ],
+        "forward": [
+          0.0551973,
+          0.9982082,
+          0.0231027
+        ],
+        "lens": 38.6,
+        "focus": 1.952
+      },
+      {
+        "frame": 40,
+        "position": [
+          1.7550001,
+          -0.1205,
+          1.2995
+        ],
+        "forward": [
+          0.0828276,
+          0.9957539,
+          0.040176
+        ],
+        "lens": 38.05,
+        "focus": 7.115904
+      },
+      {
+        "frame": 79,
+        "position": [
+          2.1370001,
+          0.406,
+          1.277
+        ],
+        "forward": [
+          0.1090649,
+          0.9924334,
+          0.0563991
+        ],
+        "lens": 37.5,
+        "focus": 24.0
+      }
+    ],
+    "camera": "轨道｜18 下关",
+    "camera_move": 1.301741,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "dark_brick_wall.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "japanese_camphor_bark.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "white_plaster_rough_02.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE",
+      "yellow_brick.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 18 下关",
+      "潮 ｜ 江面",
+      "江边 ｜ 街市、栈桥与工厂",
+      "下关 ｜ 近岸",
+      "近岸的一条船",
+      "雾中",
+      "过江"
+    ]
+  },
+  {
+    "shot": "19 三扇铁门",
+    "start": 1486,
+    "frames": 77,
+    "filename": "19.blend",
+    "sha256": "24bc8522a6467a1d240039ad189b8b372b65bdd40d0c1bd34b111a3530c15583",
+    "engine": "CYCLES",
+    "meshes": 112,
+    "lights": 19,
+    "materials": 54,
+    "unique_faces": 274636,
+    "unique_vertices": 457815,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          3.8456304,
+          -34.5932999,
+          0.8639436
+        ],
+        "forward": [
+          -0.1255871,
+          0.9867942,
+          0.1022991
+        ],
+        "lens": 37.81,
+        "focus": 32.0
+      },
+      {
+        "frame": 39,
+        "position": [
+          1.8180865,
+          -29.6241741,
+          1.1397943
+        ],
+        "forward": [
+          -0.0741045,
+          0.9921849,
+          0.1003879
+        ],
+        "lens": 37.81,
+        "focus": 26.763636
+      },
+      {
+        "frame": 77,
+        "position": [
+          -0.2213901,
+          -24.588726,
+          1.4131616
+        ],
+        "forward": [
+          0.0030108,
+          0.9951435,
+          0.0983881
+        ],
+        "lens": 37.81,
+        "focus": 23.0
+      }
+    ],
+    "camera": "19 ｜ 三扇铁门",
+    "camera_move": 10.813604,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜总统府门楼 · 三券门",
+      "二｜镂花铁门与旗帜",
+      "三｜林森路",
+      "四｜梧桐与花木",
+      "五｜前院与大堂",
+      "八｜门楼 · 檐下的光"
+    ]
+  },
+  {
+    "shot": "20 门额",
+    "start": 1563,
+    "frames": 46,
+    "filename": "20.blend",
+    "sha256": "206c3ca8186461f0a67ba96a41e7fb2cee960f7ba8de60b223d321cff10cd344",
+    "engine": "CYCLES",
+    "meshes": 112,
+    "lights": 19,
+    "materials": 54,
+    "unique_faces": 274636,
+    "unique_vertices": 457815,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -4.2091866,
+          -16.5990334,
+          6.5320144
+        ],
+        "forward": [
+          0.2470062,
+          0.9245558,
+          0.2901455
+        ],
+        "lens": 47.2,
+        "focus": 15.0
+      },
+      {
+        "frame": 24,
+        "position": [
+          -2.7128787,
+          -15.3152103,
+          6.6673474
+        ],
+        "forward": [
+          0.1854399,
+          0.9272557,
+          0.3252826
+        ],
+        "lens": 47.2,
+        "focus": 13.570692
+      },
+      {
+        "frame": 46,
+        "position": [
+          -1.2934432,
+          -14.09902,
+          6.7988877
+        ],
+        "forward": [
+          0.1112042,
+          0.924462,
+          0.3646967
+        ],
+        "lens": 47.2,
+        "focus": 12.46
+      }
+    ],
+    "camera": "20 ｜ 门额",
+    "camera_move": 3.850047,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜总统府门楼 · 三券门",
+      "二｜镂花铁门与旗帜",
+      "三｜林森路",
+      "四｜梧桐与花木",
+      "五｜前院与大堂",
+      "八｜门楼 · 檐下的光"
+    ]
+  },
+  {
+    "shot": "21 门开",
+    "start": 1609,
+    "frames": 96,
+    "filename": "21.blend",
+    "sha256": "7421a8f982023061f7710deca400190bb6d00e6c80a221436fa6633383603d92",
+    "engine": "CYCLES",
+    "meshes": 15,
+    "lights": 14,
+    "materials": 16,
+    "unique_faces": 64574,
+    "unique_vertices": 150009,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.4194635,
+          -1.7180001,
+          1.2197392
+        ],
+        "forward": [
+          -0.2212632,
+          0.9738633,
+          0.051312
+        ],
+        "lens": 47.721,
+        "focus": 1.531912
+      },
+      {
+        "frame": 49,
+        "position": [
+          0.0924657,
+          -1.4118105,
+          1.2386607
+        ],
+        "forward": [
+          -0.0325344,
+          0.9989961,
+          -0.030795
+        ],
+        "lens": 42.132,
+        "focus": 2.245696
+      },
+      {
+        "frame": 96,
+        "position": [
+          -0.006,
+          -1.112,
+          1.239
+        ],
+        "forward": [
+          -0.0059736,
+          0.9975933,
+          -0.0690794
+        ],
+        "lens": 36.294,
+        "focus": 4.49
+      }
+    ],
+    "camera": "向北穿门",
+    "camera_move": 0.763938,
+    "distance_scale": 1.0,
+    "images": {
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "green_metal_rust_rough.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt_diff.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE"
+    },
+    "groups": [
+      "01 ｜ 对开铁门",
+      "02 ｜ 穿门石路与庭院",
+      "03 ｜ 月光与廊灯",
+      "04 ｜ 摄影机"
+    ]
+  },
+  {
+    "shot": "22 穿过大堂",
+    "start": 1705,
+    "frames": 60,
+    "filename": "22.blend",
+    "sha256": "7e61742eff296a0a7f8e744967e9dc0e7b37eabf0755fb0645df189140070496",
+    "engine": "CYCLES",
+    "meshes": 129,
+    "lights": 16,
+    "materials": 46,
+    "unique_faces": 217550,
+    "unique_vertices": 419438,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.9625124,
+          43.7398872,
+          1.4319856
+        ],
+        "forward": [
+          -0.0390342,
+          0.9939652,
+          0.102516
+        ],
+        "lens": 28.421,
+        "focus": 30.0
+      },
+      {
+        "frame": 31,
+        "position": [
+          0.2882109,
+          50.6324615,
+          1.5722166
+        ],
+        "forward": [
+          -0.0131484,
+          0.9952523,
+          0.0964364
+        ],
+        "lens": 28.421,
+        "focus": 21.550596
+      },
+      {
+        "frame": 60,
+        "position": [
+          -0.3877011,
+          57.1441078,
+          1.6831238
+        ],
+        "forward": [
+          0.0216017,
+          0.9958951,
+          0.0878997
+        ],
+        "lens": 28.421,
+        "focus": 17.0
+      }
+    ],
+    "camera": "22 ｜ 穿过大堂",
+    "camera_move": 13.474471,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "pulp.png": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜大堂 · 七开间与穿堂",
+      "二｜庭院 · 树影与潮石",
+      "四｜弃置的纸页",
+      "三｜檐下月光"
+    ]
+  },
+  {
+    "shot": "23 穿堂",
+    "start": 1765,
+    "frames": 46,
+    "filename": "23.blend",
+    "sha256": "0cb077100569f1924d5f72853deeb2ffd74bb92fa4900f70b9674e72414ac066",
+    "engine": "CYCLES",
+    "meshes": 92,
+    "lights": 16,
+    "materials": 47,
+    "unique_faces": 214484,
+    "unique_vertices": 407142,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.9266415,
+          -1.8501981,
+          0.7792109
+        ],
+        "forward": [
+          -0.0238453,
+          0.9989914,
+          0.0380463
+        ],
+        "lens": 23.06,
+        "focus": 3.14
+      },
+      {
+        "frame": 24,
+        "position": [
+          -0.0670504,
+          1.7835376,
+          0.9669268
+        ],
+        "forward": [
+          0.0683371,
+          0.9964569,
+          0.0490277
+        ],
+        "lens": 23.06,
+        "focus": 4.793206
+      },
+      {
+        "frame": 46,
+        "position": [
+          -0.9904534,
+          5.2100525,
+          1.2112336
+        ],
+        "forward": [
+          0.1480626,
+          0.9873458,
+          0.056796
+        ],
+        "lens": 23.06,
+        "focus": 8.74
+      }
+    ],
+    "camera": "23 ｜ 穿堂",
+    "camera_move": 7.328986,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "pulp.png": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜堂后 · 石栏东廊",
+      "二｜内院海棠",
+      "三｜窗格与月光",
+      "四｜湿纸、散页与夹板"
+    ]
+  },
+  {
+    "shot": "24 脚步",
+    "start": 1811,
+    "frames": 58,
+    "filename": "24.blend",
+    "sha256": "1ab5d115c40f3cb255d609caeb0120cc1e3496be38cf4f25a1d08c79675e9ab9",
+    "engine": "CYCLES",
+    "meshes": 112,
+    "lights": 14,
+    "materials": 57,
+    "unique_faces": 273864,
+    "unique_vertices": 898296,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          2.2609999,
+          194.1999969,
+          1.1799999
+        ],
+        "forward": [
+          -0.0745013,
+          0.9819273,
+          0.1739793
+        ],
+        "lens": 27.65,
+        "focus": 10.0
+      },
+      {
+        "frame": 30,
+        "position": [
+          0.8724121,
+          199.8797302,
+          1.3275198
+        ],
+        "forward": [
+          -0.028902,
+          0.9841809,
+          0.1747943
+        ],
+        "lens": 27.011,
+        "focus": 10.0
+      },
+      {
+        "frame": 58,
+        "position": [
+          -0.4015212,
+          205.3099976,
+          1.4557906
+        ],
+        "forward": [
+          0.0253853,
+          0.9840493,
+          0.1760764
+        ],
+        "lens": 26.4,
+        "focus": 10.0
+      }
+    ],
+    "camera": "轨道｜24 脚步",
+    "camera_move": 11.428044,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "grey_stone_path.jpg": "FILE",
+      "pavement_02.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE",
+      "yellow_brick.jpg": "FILE"
+    },
+    "groups": [
+      "摄影组 ｜ 24 脚步",
+      "西路｜参谋本部、礼堂及图书馆",
+      "林森路｜街面、庭院与甬道",
+      "庭荫｜乔木与落叶",
+      "中路｜秘书及政务办公",
+      "中路｜大堂、二堂与礼仪空间",
+      "东路｜行政院与附属院落",
+      "子超楼 ｜ 接近台阶"
+    ]
+  },
+  {
+    "shot": "25 办公室",
+    "start": 1869,
+    "frames": 68,
+    "filename": "25.blend",
+    "sha256": "3b256f61e13d9aba1c32336620e2c7d253513eaa74770d1090494c1bdbbfe96b",
+    "engine": "CYCLES",
+    "meshes": 28,
+    "lights": 12,
+    "materials": 56,
+    "unique_faces": 166909,
+    "unique_vertices": 231535,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -1.211,
+          -2.9319999,
+          1.295
+        ],
+        "forward": [
+          0.3703338,
+          0.9275334,
+          -0.0503457
+        ],
+        "lens": 38.0,
+        "focus": 3.074763
+      },
+      {
+        "frame": 35,
+        "position": [
+          -1.0436029,
+          -2.8098865,
+          1.2706381
+        ],
+        "forward": [
+          0.3355768,
+          0.9401956,
+          -0.0584851
+        ],
+        "lens": 38.0,
+        "focus": 2.859364
+      },
+      {
+        "frame": 68,
+        "position": [
+          -0.882,
+          -2.6919999,
+          1.2359999
+        ],
+        "forward": [
+          0.2968108,
+          0.952826,
+          -0.063451
+        ],
+        "lens": 38.0,
+        "focus": 2.64446
+      }
+    ],
+    "camera": "摄影机 25",
+    "camera_move": 0.41164,
+    "distance_scale": 1.0,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "herringbone_parquet.jpg": "FILE",
+      "paper.png": "FILE",
+      "porcelain.png": "FILE",
+      "title.png": "FILE"
+    },
+    "groups": [
+      "建筑 | 鱼骨地板 · 墙裙",
+      "二楼 | 总统办公室",
+      "书案 | 玺钮石章与函册",
+      "台钟 | 清漆黄铜 · 罗马字珐琅盘",
+      "摄影 | 二楼灯光",
+      "摄影 | 摄影机与焦点"
+    ]
+  },
+  {
+    "shot": "26 书与印",
+    "start": 1937,
+    "frames": 53,
+    "filename": "26.blend",
+    "sha256": "1745956485e0ddd77a61159a4b8794d4d02b19d6713bd341ff489b46160ca245",
+    "engine": "CYCLES",
+    "meshes": 28,
+    "lights": 12,
+    "materials": 56,
+    "unique_faces": 166909,
+    "unique_vertices": 231535,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -0.992,
+          -1.517,
+          1.235
+        ],
+        "forward": [
+          0.4154929,
+          0.8885727,
+          -0.1944331
+        ],
+        "lens": 58.0,
+        "focus": 1.638637
+      },
+      {
+        "frame": 27,
+        "position": [
+          -0.8595,
+          -1.4395,
+          1.2121601
+        ],
+        "forward": [
+          0.3925685,
+          0.897878,
+          -0.1992614
+        ],
+        "lens": 58.0,
+        "focus": 1.46106
+      },
+      {
+        "frame": 53,
+        "position": [
+          -0.727,
+          -1.362,
+          1.178
+        ],
+        "forward": [
+          0.3654067,
+          0.9098033,
+          -0.1968145
+        ],
+        "lens": 58.0,
+        "focus": 1.269629
+      }
+    ],
+    "camera": "摄影机 26",
+    "camera_move": 0.312447,
+    "distance_scale": 1.0,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "herringbone_parquet.jpg": "FILE",
+      "paper.png": "FILE",
+      "porcelain.png": "FILE",
+      "title.png": "FILE"
+    },
+    "groups": [
+      "建筑 | 鱼骨地板 · 墙裙",
+      "二楼 | 总统办公室",
+      "书案 | 玺钮石章与函册",
+      "台钟 | 清漆黄铜 · 罗马字珐琅盘",
+      "摄影 | 二楼灯光",
+      "摄影 | 摄影机与焦点"
+    ]
+  },
+  {
+    "shot": "27 台钟",
+    "start": 1990,
+    "frames": 99,
+    "filename": "27.blend",
+    "sha256": "4276141adf3b41fca1db2e831ba265d01dcea77e24fb78f334ef78e8119854c2",
+    "engine": "CYCLES",
+    "meshes": 28,
+    "lights": 12,
+    "materials": 56,
+    "unique_faces": 166909,
+    "unique_vertices": 231535,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.097,
+          -1.348,
+          1.006
+        ],
+        "forward": [
+          -0.2188354,
+          0.9717773,
+          -0.0880905
+        ],
+        "lens": 66.5,
+        "focus": 1.097407
+      },
+      {
+        "frame": 50,
+        "position": [
+          0.055,
+          -1.3,
+          0.9922401
+        ],
+        "forward": [
+          -0.1689899,
+          0.9824991,
+          -0.0783444
+        ],
+        "lens": 66.5,
+        "focus": 1.003586
+      },
+      {
+        "frame": 99,
+        "position": [
+          0.013,
+          -1.252,
+          0.973
+        ],
+        "forward": [
+          -0.1125092,
+          0.9917479,
+          -0.0614634
+        ],
+        "lens": 66.5,
+        "focus": 0.914464
+      }
+    ],
+    "camera": "摄影机 27",
+    "camera_move": 0.131868,
+    "distance_scale": 1.0,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "herringbone_parquet.jpg": "FILE",
+      "paper.png": "FILE",
+      "porcelain.png": "FILE",
+      "title.png": "FILE"
+    },
+    "groups": [
+      "建筑 | 鱼骨地板 · 墙裙",
+      "二楼 | 总统办公室",
+      "书案 | 玺钮石章与函册",
+      "台钟 | 清漆黄铜 · 罗马字珐琅盘",
+      "摄影 | 二楼灯光",
+      "摄影 | 摄影机与焦点"
+    ]
+  },
+  {
+    "shot": "28 原来在一楼",
+    "start": 2089,
+    "frames": 91,
+    "filename": "28.blend",
+    "sha256": "5efbb9628fc1eb9cc3e8714b7d3bfc2615467ae931ced845a508145fcaab4c0a",
+    "engine": "CYCLES",
+    "meshes": 49,
+    "lights": 16,
+    "materials": 58,
+    "unique_faces": 240056,
+    "unique_vertices": 329329,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.219,
+          -1.6619999,
+          0.383
+        ],
+        "forward": [
+          -0.2624162,
+          0.9606715,
+          -0.0908188
+        ],
+        "lens": 32.0,
+        "focus": 1.3207
+      },
+      {
+        "frame": 46,
+        "position": [
+          0.375,
+          -2.007,
+          0.52866
+        ],
+        "forward": [
+          -0.276256,
+          0.9578716,
+          -0.0785154
+        ],
+        "lens": 32.0,
+        "focus": 2.226961
+      },
+      {
+        "frame": 91,
+        "position": [
+          0.531,
+          -2.352,
+          0.663
+        ],
+        "forward": [
+          -0.2856314,
+          0.9560157,
+          -0.0666987
+        ],
+        "lens": 32.0,
+        "focus": 3.214353
+      }
+    ],
+    "camera": "摄影机 28",
+    "camera_move": 0.807438,
+    "distance_scale": 1.0,
+    "images": {
+      "dark_wood.jpg": "FILE",
+      "form0.png": "FILE",
+      "form1.png": "FILE",
+      "herringbone_parquet.jpg": "FILE",
+      "paper.png": "FILE",
+      "porcelain.png": "FILE",
+      "title.png": "FILE"
+    },
+    "groups": [
+      "建筑 | 鱼骨地板 · 墙裙",
+      "第一局 | 收发档案柜",
+      "第一局 | 两侧办公桌",
+      "第一局 | 近景 · 案头收文",
+      "第一局 | 椅与散页",
+      "摄影 | 窗扇光与灯下",
+      "摄影 | 摄影机与焦点"
+    ]
+  },
+  {
+    "shot": "29 拾起公文",
+    "start": 2180,
+    "frames": 67,
+    "filename": "29.blend",
+    "sha256": "2c7c4e342328012698295c7fe5860813c09b2e74a44d582929d8f7cf7b2605e3",
+    "engine": "CYCLES",
+    "meshes": 361,
+    "lights": 9,
+    "materials": 21,
+    "unique_faces": 107620,
+    "unique_vertices": 112494,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -0.368,
+          -6.9320002,
+          2.0569999
+        ],
+        "forward": [
+          -0.0623425,
+          0.9765177,
+          -0.2062202
+        ],
+        "lens": 49.0,
+        "focus": 7.754211
+      },
+      {
+        "frame": 34,
+        "position": [
+          0.4445,
+          -5.9890003,
+          2.0999999
+        ],
+        "forward": [
+          -0.1513628,
+          0.95679,
+          -0.2482786
+        ],
+        "lens": 49.0,
+        "focus": 6.270136
+      },
+      {
+        "frame": 67,
+        "position": [
+          1.257,
+          -5.046,
+          2.1429999
+        ],
+        "forward": [
+          -0.2659153,
+          0.9162284,
+          -0.2996907
+        ],
+        "lens": 49.0,
+        "focus": 5.441494
+      }
+    ],
+    "camera": "地面的折页 · 拾起公文",
+    "camera_move": 2.490987,
+    "distance_scale": 0.10000000149011612,
+    "images": {
+      "award.png": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "issue.png": "FILE",
+      "porcelain.png": "FILE",
+      "pulp.png": "FILE",
+      "register.png": "FILE"
+    },
+    "groups": [
+      "01｜旧木地面",
+      "02｜文书局 · 桌脚与后墙",
+      "03｜散落与折叠",
+      "10｜月光与扫过的灯",
+      "17｜悬浮纸尘 · 两股对流",
+      "18｜摄影机 · 镜头与焦面"
+    ]
+  },
+  {
+    "shot": "30 嘉奖令",
+    "start": 2247,
+    "frames": 87,
+    "filename": "30.blend",
+    "sha256": "9e7843bc0c0d2d422aa73fa0926529b878f8995e55eebfc3affd5b287a667218",
+    "engine": "CYCLES",
+    "meshes": 331,
+    "lights": 5,
+    "materials": 21,
+    "unique_faces": 73558,
+    "unique_vertices": 77866,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          0.478575,
+          -3.7265003,
+          4.254343
+        ],
+        "forward": [
+          -0.1220072,
+          0.874917,
+          -0.4686521
+        ],
+        "lens": 65.0,
+        "focus": 4.700606
+      },
+      {
+        "frame": 44,
+        "position": [
+          0.246575,
+          -3.5300002,
+          4.172843
+        ],
+        "forward": [
+          -0.068783,
+          0.8751659,
+          -0.4789087
+        ],
+        "lens": 65.0,
+        "focus": 4.462441
+      },
+      {
+        "frame": 87,
+        "position": [
+          0.014575,
+          -3.3335001,
+          4.0913429
+        ],
+        "forward": [
+          -0.009861,
+          0.8724597,
+          -0.4885867
+        ],
+        "lens": 65.0,
+        "focus": 4.229334
+      }
+    ],
+    "camera": "三十镜｜奖令道具 · 纸纤维与墨痕",
+    "camera_move": 0.629535,
+    "distance_scale": 0.10000000149011612,
+    "images": {
+      "award.png": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "issue.png": "FILE",
+      "porcelain.png": "FILE",
+      "pulp.png": "FILE",
+      "register.png": "FILE"
+    },
+    "groups": [
+      "01｜桌边的缓坡",
+      "03｜绿罩台灯与卷宗",
+      "04｜道具：嘉獎令",
+      "11｜桌灯与外窗",
+      "17｜悬浮纸尘 · 两股对流",
+      "18｜摄影机 · 镜头与焦面"
+    ]
+  },
+  {
+    "shot": "31 所谓大捷",
+    "start": 2334,
+    "frames": 138,
+    "filename": "31.blend",
+    "sha256": "3d8d1d7365e4279168df871c27066654a09bb9f0a4aac51a5962e725a4c63f44",
+    "engine": "CYCLES",
+    "meshes": 361,
+    "lights": 9,
+    "materials": 21,
+    "unique_faces": 107620,
+    "unique_vertices": 112494,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          1.27,
+          -4.7119999,
+          1.4299999
+        ],
+        "forward": [
+          -0.2997923,
+          0.9311104,
+          -0.2077456
+        ],
+        "lens": 56.0,
+        "focus": 4.902121
+      },
+      {
+        "frame": 70,
+        "position": [
+          1.058038,
+          -4.4177766,
+          1.5102427
+        ],
+        "forward": [
+          -0.3083532,
+          0.9208518,
+          -0.2386431
+        ],
+        "lens": 56.0,
+        "focus": 4.176428
+      },
+      {
+        "frame": 138,
+        "position": [
+          0.85,
+          -4.1290002,
+          1.589
+        ],
+        "forward": [
+          -0.3173646,
+          0.908365,
+          -0.2723107
+        ],
+        "lens": 56.0,
+        "focus": 3.819722
+      }
+    ],
+    "camera": "地面的折页 · 所谓大捷",
+    "camera_move": 0.735914,
+    "distance_scale": 0.10000000149011612,
+    "images": {
+      "award.png": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "issue.png": "FILE",
+      "porcelain.png": "FILE",
+      "pulp.png": "FILE",
+      "register.png": "FILE"
+    },
+    "groups": [
+      "01｜旧木地面",
+      "02｜文书局 · 桌脚与后墙",
+      "03｜散落与折叠",
+      "10｜月光与扫过的灯",
+      "17｜悬浮纸尘 · 两股对流",
+      "18｜摄影机 · 镜头与焦面"
+    ]
+  },
+  {
+    "shot": "32 天亮",
+    "start": 2472,
+    "frames": 145,
+    "filename": "32.blend",
+    "sha256": "6659a33528a154619f45b64773c8f2677ced1e4b45906be30ca29aa9f965b99c",
+    "engine": "CYCLES",
+    "meshes": 140,
+    "lights": 7,
+    "materials": 56,
+    "unique_faces": 276344,
+    "unique_vertices": 463579,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -2.4131868,
+          -23.5590324,
+          12.9360142
+        ],
+        "forward": [
+          0.0680774,
+          0.9874752,
+          0.142331
+        ],
+        "lens": 26.662,
+        "focus": 25.0
+      },
+      {
+        "frame": 73,
+        "position": [
+          -0.3499205,
+          -34.0749893,
+          7.2848229
+        ],
+        "forward": [
+          -0.004339,
+          0.9827101,
+          0.1851002
+        ],
+        "lens": 26.107,
+        "focus": 31.617647
+      },
+      {
+        "frame": 145,
+        "position": [
+          1.7209971,
+          -44.5958366,
+          1.6402463
+        ],
+        "forward": [
+          -0.041538,
+          0.9775903,
+          0.206378
+        ],
+        "lens": 25.552,
+        "focus": 43.0
+      }
+    ],
+    "camera": "32 ｜ 天亮",
+    "camera_move": 24.232893,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜总统府门楼 · 三券门",
+      "二｜镂花铁门与旗帜",
+      "三｜林森路",
+      "四｜梧桐与花木",
+      "五｜前院与大堂",
+      "八｜门楼 · 檐下的光"
+    ]
+  },
+  {
+    "shot": "33 四月二十五",
+    "start": 2617,
+    "frames": 113,
+    "filename": "33.blend",
+    "sha256": "55888b1d76e519c93aae98b5959f890fb60917df100651d637d828933c1a95fa",
+    "engine": "CYCLES",
+    "meshes": 298,
+    "lights": 12,
+    "materials": 59,
+    "unique_faces": 206291,
+    "unique_vertices": 336300,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -0.6661867,
+          -9.0530319,
+          1.070014
+        ],
+        "forward": [
+          0.0214002,
+          0.9983031,
+          0.0541569
+        ],
+        "lens": 27.1,
+        "focus": 7.04
+      },
+      {
+        "frame": 57,
+        "position": [
+          -0.312567,
+          -6.6432457,
+          1.2132117
+        ],
+        "forward": [
+          0.0103292,
+          0.9985578,
+          0.0526844
+        ],
+        "lens": 27.1,
+        "focus": 11.610643
+      },
+      {
+        "frame": 113,
+        "position": [
+          0.0393557,
+          -4.2304797,
+          1.3540106
+        ],
+        "forward": [
+          -0.0003008,
+          0.9986742,
+          0.0514763
+        ],
+        "lens": 27.1,
+        "focus": 29.879999
+      }
+    ],
+    "camera": "33 ｜ 四月二十五",
+    "camera_move": 4.882158,
+    "distance_scale": 1.0,
+    "images": {
+      "bark_platanus.jpg": "FILE",
+      "concrete_pavement_03_rough.jpg": "FILE",
+      "dark_wood.jpg": "FILE",
+      "grass_ground.jpg": "FILE",
+      "green_metal_rust_disp.jpg": "FILE",
+      "grey_plaster_02.jpg": "FILE",
+      "old_sandstone_02.jpg": "FILE",
+      "rusty_metal_03_disp.jpg": "FILE",
+      "worn.jpg": "FILE",
+      "worn_asphalt.jpg": "FILE",
+      "worn_asphalt_disp.jpg": "FILE",
+      "worn_concrete_floor.jpg": "FILE"
+    },
+    "groups": [
+      "九｜轨道与摄影机",
+      "七｜天光与云层",
+      "一｜总统府门楼 · 三券门",
+      "二｜镂花铁门与旗帜",
+      "三｜林森路",
+      "四｜梧桐与花木",
+      "五｜前院与大堂",
+      "八｜门楼 · 檐下的光"
+    ]
+  },
+  {
+    "shot": "34 物品清册",
+    "start": 2730,
+    "frames": 151,
+    "filename": "34.blend",
+    "sha256": "c4be281baaac0ecef552000d89b4c8b656551c121b4598bb928b43d8c06d7faa",
+    "engine": "CYCLES",
+    "meshes": 631,
+    "lights": 6,
+    "materials": 29,
+    "unique_faces": 66798,
+    "unique_vertices": 79407,
+    "poses": [
+      {
+        "frame": 1,
+        "position": [
+          -4.2394452,
+          -12.8589525,
+          9.7106638
+        ],
+        "forward": [
+          0.2396063,
+          0.7885258,
+          -0.5664061
+        ],
+        "lens": 68.0,
+        "focus": 16.408791
+      },
+      {
+        "frame": 76,
+        "position": [
+          -2.0332201,
+          -9.0260143,
+          8.537921
+        ],
+        "forward": [
+          0.1533005,
+          0.7354569,
+          -0.6600016
+        ],
+        "lens": 68.0,
+        "focus": 12.512169
+      },
+      {
+        "frame": 151,
+        "position": [
+          -0.6194612,
+          -5.4651608,
+          6.5217619
+        ],
+        "forward": [
+          0.077295,
+          0.6633444,
+          -0.7443115
+        ],
+        "lens": 68.0,
+        "focus": 8.49824
+      }
+    ],
+    "camera": "三十四镜｜物品清册 · 从卷宗推向封面",
+    "camera_move": 8.90474,
+    "distance_scale": 0.10000000149011612,
+    "images": {
+      "award.png": "FILE",
+      "dark_wood.jpg": "FILE",
+      "file.png": "FILE",
+      "issue.png": "FILE",
+      "porcelain.png": "FILE",
+      "pulp.png": "FILE",
+      "register.png": "FILE"
+    },
+    "groups": [
+      "01｜晨光中的清点",
+      "02｜封存材料",
+      "03｜线装清册与题签",
+      "04｜钢笔、盖碗与印泥盒",
+      "05｜黄铜台灯",
+      "06｜窗与椅",
+      "11｜日光与反光板",
+      "13｜窗外的树影",
+      "17｜悬浮纸尘 · 两股对流",
+      "18｜摄影机 · 镜头与焦面"
+    ]
+  }
+]
